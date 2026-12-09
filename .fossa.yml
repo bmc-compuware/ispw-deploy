@@ -1,0 +1,21 @@
+version: 3
+
+telemetry:
+  scope: "off"
+
+project:
+  id: ami-devx-code-pipeline-ispw-deploy
+  name: AMI-DevX-Code-Pipeline-Ispw-Deploy
+  team: AMI-DevX-Code-Pipeline-Team
+  url: https://github.com/bmc-compuware/ispw-deploy
+  releaseGroup:
+    name: AMI-DevX-Code-Pipeline
+    release: "2.3.0"
+
+vendoredDependencies:
+  licenseScanPathFilters:
+    exclude:
+      - "**/test/**"
+      - "**/node_modules/**"
+      - "**/dist/**"
+      - "**/out/**"
